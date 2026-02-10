@@ -1,0 +1,9 @@
+﻿<Application x:Class="MSSS_Galileo_Satelite_Data_Processor.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:MSSS_Galileo_Satelite_Data_Processor"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>
